@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO 1: TITLE TAG -->
+    <title>VELORA | Premium Men's & Women's Clothing in Pakistan</title>
+
+    <!-- SEO 2: META DESCRIPTION -->
+    <meta name="description" content="Shop premium men's and women's clothing at VELORA Pakistan. Discover stylish shirts, elegant dresses and modern fashion at affordable prices.">
+
+    <meta name="keywords" content="VELORA, clothing brand Pakistan, men's clothing, women's clothing, premium fashion, online clothing store Pakistan">
+
+    <meta name="author" content="VELORA">
+    <meta name="robots" content="index, follow">
+
+    <!-- SOCIAL MEDIA SEO -->
+    <meta property="og:title" content="VELORA | Premium Fashion Store">
+    <meta property="og:description" content="Discover premium fashion for men and women at VELORA Pakistan.">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+    <a href="#home" class="logo">VELORA<span>.</span></a>
+
+    <!-- SEO 7: INTERNAL LINKING -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#collection">Collection</a>
+        <a href="#men">Men</a>
+        <a href="#women">Women</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="cart-btn" onclick="toggleCart()">
+        Bag (<span id="cart-count">0</span>)
+    </button>
+
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="tagline">PREMIUM FASHION COLLECTION 2026</p>
+
+        <!-- SEO 3: H1 HEADING -->
+        <h1>
+            Premium Fashion<br>
+            <span>For Everyone.</span>
+        </h1>
+
+        <!-- SEO 5: KEYWORD USAGE -->
+        <p>
+            Discover stylish men's and women's clothing
+            with timeless elegance and exceptional quality.
+        </p>
+
+        <a href="#collection" class="main-btn">
+            EXPLORE COLLECTION
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="intro" id="about">
+
+    <p>DISCOVER VELORA</p>
+
+    <h2>Fashion That Defines Your Style</h2>
+
+    <!-- SEO 8: QUALITY CONTENT -->
+    <p>
+        VELORA is a premium clothing brand in Pakistan,
+        offering stylish fashion collections for men and women.
+        Discover modern outfits, elegant designs and quality
+        clothing that bring comfort and confidence to your style.
+    </p>
+
+</section>
+
+
+<!-- PRODUCTS SECTION -->
+<section class="products" id="collection">
+
+    <div class="section-heading">
+
+        <p>CURATED FOR YOU</p>
+
+        <!-- SEO 3: H2 HEADING -->
+        <h2>Explore Our Clothing Collection</h2>
+
+        <p>
+            Shop premium fashion and discover your favourite styles.
+        </p>
+
+    </div>
+
+
+    <!-- PRODUCT FILTERS -->
+    <div class="filters">
+
+        <button class="filter active"
+            onclick="filterProducts('All',this)">
+            All
+        </button>
+
+        <button class="filter"
+            id="men"
+            onclick="filterProducts('Men',this)">
+            Men
+        </button>
+
+        <button class="filter"
+            id="women"
+            onclick="filterProducts('Women',this)">
+            Women
+        </button>
+
+    </div>
+
+
+    <!-- PRODUCTS WILL LOAD THROUGH JAVASCRIPT -->
+    <div class="product-grid" id="product-grid"></div>
+
+</section>
+
+
+<!-- SEO CONTENT SECTION -->
+<section class="seo-content">
+
+    <h2>Premium Men's and Women's Clothing in Pakistan</h2>
+
+    <p>
+        Looking for fashionable clothing in Pakistan?
+        VELORA brings you a collection of modern men's
+        and women's outfits designed for everyday style
+        and special occasions.
+    </p>
+
+
+    <h3>Men's Fashion Collection</h3>
+
+    <p>
+        Explore stylish men's shirts, casual wear and
+        modern outfits. Find clothing that combines
+        comfort, quality and contemporary fashion.
+    </p>
+
+
+    <h3>Women's Fashion Collection</h3>
+
+    <p>
+        Discover elegant women's dresses, fashionable
+        outfits and modern clothing styles. Find your
+        favourite looks with VELORA.
+    </p>
+
+
+    <h3>Why Choose VELORA?</h3>
+
+    <p>
+        We focus on quality, modern designs and a
+        convenient online shopping experience.
+        Explore our collection and enjoy shopping
+        with VELORA Pakistan.
+    </p>
+
+    <a href="#collection">Explore Our Collection</a>
+
+</section>
+
+
+<!-- BANNER -->
+<section class="banner">
+
+    <p>THE VELORA EXPERIENCE</p>
+
+    <h2>Wear Your Confidence.</h2>
+
+    <a href="#collection" class="main-btn">
+        SHOP NOW
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer id="contact">
+
+    <h2>VELORA<span>.</span></h2>
+
+    <p>Premium Men's and Women's Fashion in Pakistan.</p>
+
+    <p>Quality | Style | Elegance</p>
+
+    <a href="#home">Back to Home</a>
+
+    <p>© 2026 VELORA. All Rights Reserved.</p>
+
+</footer>
+
+
+<!-- SHOPPING CART -->
+<div class="cart-overlay" id="cart">
+
+    <div class="cart-panel">
+
+        <button class="close" onclick="toggleCart()">✕</button>
+
+        <h2>Your Shopping Bag</h2>
+
+        <div id="cart-items"></div>
+
+        <h3>
+            Total: Rs. <span id="total">0</span>
+        </h3>
+
+        <button class="checkout" onclick="checkout()">
+            ORDER ON WHATSAPP
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
